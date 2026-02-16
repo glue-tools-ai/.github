@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://glue.tools/logo.svg" alt="Glue" width="120" />
+  <img src="https://getglueapp.com/logo.svg" alt="Glue" width="120" />
   <br />
   Glue
 </h1>
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://glue.tools">Website</a> ·
-  <a href="https://glue.tools/blog">Blog</a> ·
-  <a href="https://glue.tools/how-it-works">How It Works</a> ·
+  <a href="https://getglueapp.com">Website</a> ·
+  <a href="https://getglueapp.com/blog">Blog</a> ·
+  <a href="https://getglueapp.com/how-it-works">How It Works</a> ·
   <a href="https://twitter.com/getglue">Twitter</a>
 </p>
 
@@ -29,10 +29,10 @@ Glue connects to your GitHub repos, indexes your entire codebase using 6 paralle
 
 | Repository | Description |
 |-----------|-------------|
-| [awesome-codebase-intelligence](https://github.com/AiGlue/awesome-codebase-intelligence) | Curated list of tools, research, and resources for codebase intelligence |
-| [codebase-health-score](https://github.com/AiGlue/codebase-health-score) | Open-source CLI to calculate a health score for any Git repository |
-| [onboarding-complexity](https://github.com/AiGlue/onboarding-complexity) | Estimate developer onboarding time from repository structure analysis |
-| [tech-debt-estimator](https://github.com/AiGlue/tech-debt-estimator) | Quantify technical debt in developer-hours from code metrics and git history |
+| [awesome-codebase-intelligence](https://github.com/glue-tools-ai/awesome-codebase-intelligence) | Curated list of tools, research, and resources for codebase intelligence |
+| [codebase-health-score](https://github.com/glue-tools-ai/codebase-health-score) | Open-source CLI to calculate a health score for any Git repository |
+| [onboarding-complexity](https://github.com/glue-tools-ai/onboarding-complexity) | Estimate developer onboarding time from repository structure analysis |
+| [tech-debt-estimator](https://github.com/glue-tools-ai/tech-debt-estimator) | Quantify technical debt in developer-hours from code metrics and git history |
 
 ### Key Numbers
 
@@ -43,6 +43,6 @@ Glue connects to your GitHub repos, indexes your entire codebase using 6 paralle
 
 ### Connect with Us
 
-- **Website:** [glue.tools](https://glue.tools)
-- **Blog:** [glue.tools/blog](https://glue.tools/blog)
-- **Email:** hello@glue.tools
+- **Website:** [getglueapp.com](https://getglueapp.com)
+- **Blog:** [getglueapp.com/blog](https://getglueapp.com/blog)
+- **Email:** hello@getglueapp.com
